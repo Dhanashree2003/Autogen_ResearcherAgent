@@ -4,3 +4,5 @@ python-dotenv
 autogen
 autogen-ext
 aiohttp
+autogen-core>=0.1.0
+openai>=1.0.0
